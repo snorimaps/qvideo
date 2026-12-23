@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """QGIS map canvas overlays: GPX tracks, position marker, and 360° FOV cone."""
 
 import math

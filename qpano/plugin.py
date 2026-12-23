@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Main QGIS plugin controller for qPano."""
 
 import os

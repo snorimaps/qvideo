@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Interactive QGIS map tool: click near any playlist GPX track to seek."""
 
 from typing import Callable, List, Optional

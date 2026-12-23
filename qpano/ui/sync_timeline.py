@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Interactive visual dual-timeline widget for aligning Video and GPX."""
 
 from qgis.PyQt.QtCore import QRectF, pyqtSignal

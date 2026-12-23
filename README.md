@@ -2,7 +2,9 @@
 
 A lightweight, **zero-external-dependency** QGIS plugin for **QGIS 3 & QGIS 4** that plays georeferenced videos (`.mp4` + `.gpx`) — both **regular flat** and **360° equirectangular** — docked side by side with the QGIS map canvas, with bidirectional cursor and view synchronization.
 
-**Version:** `0.1.0`
+**Version:** `0.1.0`  
+**Author:** Srikanth Nori  
+GeoVista Technologies - geovista[dot]in
 
 ![qvideo running side by side in QGIS](docs/screenshot.jpg)
 

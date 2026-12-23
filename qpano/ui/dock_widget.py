@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Side-by-side QDockWidget UI for qPano.
 
 Includes:

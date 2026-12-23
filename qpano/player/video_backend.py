@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Cross-version QtMultimedia video decoder backend (Qt5 & Qt6).
 
 Emits decoded video frames as ``QImage`` objects so both regular flat and

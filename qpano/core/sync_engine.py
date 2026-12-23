@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Synchronization engine mapping video time (ms) ↔ GPX track position."""
 
 from enum import Enum

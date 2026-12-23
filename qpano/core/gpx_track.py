@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Pure-Python GPX 1.0/1.1 parser with smooth timestamp interpolation."""
 
 from bisect import bisect_right

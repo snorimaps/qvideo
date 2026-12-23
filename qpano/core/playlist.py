@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Playlist model holding multiple video/GPX pairs."""
 
 from dataclasses import dataclass, field

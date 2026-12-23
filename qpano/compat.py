@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Qt5 (QGIS 3 / PyQt5) and Qt6 (QGIS 4 / PyQt6) compatibility helpers."""
 
 import importlib

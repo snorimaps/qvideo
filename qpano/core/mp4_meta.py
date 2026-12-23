@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Pure-Python ISO BMFF (MP4) metadata parser.
 
 Seeks through top-level MP4 boxes without reading ``mdat`` payload bytes so

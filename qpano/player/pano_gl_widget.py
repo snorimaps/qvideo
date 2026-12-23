@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Interactive 360-degree equirectangular & regular flat video viewer.
 
 Uses Qt's built-in ``QOpenGLWidget`` + GLSL fragment shader (no PyOpenGL,

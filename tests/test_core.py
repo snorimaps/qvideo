@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Unit tests for core pure-Python modules (runnable without QGIS)."""
 
 import os

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Author: Srikanth Nori
+# GeoVista Technologies - geovista[dot]in
 """Crisp monochrome vector SVG icons for qPano video controls.
 
 Rendered via Qt's built-in QSvgRenderer (bundled with QGIS 3 & 4) so icons
