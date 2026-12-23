@@ -105,5 +105,3 @@ The core metadata, GPX, sync, motion-start, and sidecar tests run without a QGIS
 ```bash
 python -m unittest discover -s tests -v
 ```
-
-*(If running on your own sample MP4 + GPX, place them in `test/Sample_Test/`.)*
