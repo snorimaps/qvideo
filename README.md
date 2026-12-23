@@ -8,6 +8,16 @@ A lightweight, **zero-external-dependency** QGIS plugin for **QGIS 3 & QGIS 4** 
 
 ---
 
+## Compatibility
+
+| QGIS Version | Status | Notes |
+| :--- | :--- | :--- |
+| **QGIS 2.x** | Not supported | QGIS 2 uses Python 2 / PyQt4, which are not supported. |
+| **QGIS 3.x** (`3.22+`) | Supported | Uses PyQt5 / Qt5 (`QAbstractVideoSurface` + OpenGL 2.0 shader or CPU fallback). Tested on QGIS 3.34.10 LTR. |
+| **QGIS 4.x** | Supported | Uses PyQt6 / Qt6 (`QVideoSink` + `QAudioOutput` + `QtOpenGLWidgets`). `supportsQt6=True`. Tested on QGIS 4.2.0. |
+
+---
+
 ## Major Features
 
 - **Regular & 360° equirectangular video playback**
