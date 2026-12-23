@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test media / large videos
+test/Sample_Test/*.mp4
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+
+# Local qPano sidecars
+*.qpano.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

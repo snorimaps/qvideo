@@ -1,0 +1,18 @@
+[general]
+name=qPano
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+description=Synchronized regular and 360-degree georeferenced video player alongside the QGIS map canvas
+version=0.1.0
+author=qPano Contributors
+email=qpano@example.com
+about=Open regular and 360-degree equirectangular georeferenced videos (MP4 + GPX) side by side with the QGIS map canvas. Supports bidirectional cursor synchronization, live 360-degree field-of-view cone on the map, timestamp mismatch alignment prompts, and multi-video playlists. Zero external dependencies.
+tracker=https://github.com/example/qpano/issues
+repository=https://github.com/example/qpano
+tags=video,360,panorama,gpx,georeferenced,equirectangular,streetview,playlist
+homepage=https://github.com/example/qpano
+category=Plugins
+icon=resources/icon.svg
+experimental=True
+deprecated=False
+supportsQt6=True
